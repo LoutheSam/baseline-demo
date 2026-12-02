@@ -1,0 +1,1 @@
+import{n as e}from"./index-D1j9Mc4J.js";var t=e();function n(){return(0,t.jsx)(`main`,{className:`screen`,children:(0,t.jsx)(`p`,{className:`sub`,children:`Not in the demo.`})})}export{n as default};
