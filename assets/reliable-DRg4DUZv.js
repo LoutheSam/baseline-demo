@@ -1,0 +1,1 @@
+var e=/^(restingHr|walkingHr|hrv|hr$|hrMin|hrMax|hrAvg|hrvSleep|hrvWatch)/,t=t=>typeof t==`string`&&e.test(t),n=(e,n)=>!(t(n)&&typeof e==`string`&&e<`2021-01-01`);export{n as t};

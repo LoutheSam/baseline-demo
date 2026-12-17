@@ -1,0 +1,1 @@
+import{r as e,t}from"./userdb-CBxHn9a3.js";import{u as n}from"./db-Br3fWHv6.js";async function r(){let r=t(),i=(await n().catch(()=>[null])).length;e(),!i&&typeof indexedDB<`u`&&indexedDB.deleteDatabase(r),window.location.replace(`/`)}export{r as signOutShared};
