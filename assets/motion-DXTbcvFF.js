@@ -1,0 +1,1 @@
+var e=new Set;function t(t){return e.has(t)?!0:(e.add(t),!1)}function n(){return typeof window<`u`&&typeof window.matchMedia==`function`&&window.matchMedia(`(prefers-reduced-motion: reduce)`).matches}export{t as n,n as t};

@@ -1,0 +1,1 @@
+var e=/metoprolol|atenolol|propranolol|bisoprolol|carvedilol|nebivolol|nadolol|labetalol|sotalol|acebutolol|pindolol|lopressor|toprol|tenormin|tenoretic|inderal|zebeta|\bziac\b|coreg|bystolic|corgard|trandate|betapace/i,t=t=>(t||[]).some(t=>!!t?.name&&!t._deleted&&!t.deleted&&t.active!==!1&&e.test(t.name));export{t as n,e as t};

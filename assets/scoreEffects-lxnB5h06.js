@@ -1,0 +1,1 @@
+function e(e){let t=e.reduce((e,t)=>e+t.weight,0);return e.map(e=>{let n=e.weight/t;return{d:e,share:n,points:(e.score-e.neutral)*n}}).sort((e,t)=>Math.abs(t.points)-Math.abs(e.points))}export{e as t};
