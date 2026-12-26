@@ -1,0 +1,1 @@
+var e=e=>t=>{let n=t.currentTarget,r=n.closest(`dialog, .card, section, main`);return setTimeout(()=>{if(document.activeElement!==document.body)return;let e=[!n.disabled&&n,r,document.querySelector(`main`)].find(e=>e?.isConnected);e&&(e!==n&&(e.tabIndex=-1,e.style.outline=`none`),e.focus({preventScroll:!0}))},80),e(t)};export{e as t};

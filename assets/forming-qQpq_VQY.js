@@ -1,0 +1,1 @@
+import"./metricDefs-BKdOVwlj.js";import{_ as e}from"./freshness-BFMs6mGo.js";import{t}from"./coach-CjcLOxj8.js";function n(n,r){if(!n?.length)return null;let i=r||n.at(-1).date,a=e(i,-6),o=0;for(let e of n){if(e.date>=a)break;if(t.some(t=>e[t]!=null)&&o++,o>=20)return null}return{have:o,need:20}}export{n as t};

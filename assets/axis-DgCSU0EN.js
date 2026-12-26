@@ -1,0 +1,1 @@
+import{Yt as e}from"./metricDefs-BKdOVwlj.js";var t=180,n=e=>{let t=Math.round(e);return t%60?`${Math.floor(t/60)}h ${t%60}m`:`${t/60}h`};function r(r,i=[]){return r?.unit===`clock`?{tickFmt:e,tickUnit:60}:r?.unit===`min`&&Math.max(0,...i.filter(Number.isFinite))>=t?{tickFmt:n,tickUnit:60}:{}}export{r as t};
