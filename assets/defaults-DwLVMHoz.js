@@ -1,0 +1,1 @@
+var e={reveilleTime:`05:00`,reveilleConfirmed:!1,sleepLatencyMin:15,hrMaxOverride:null,weightKg:null,heightCm:null,targetRestingHr:null,targetVo2max:null,restingHrAlert:5,proteinG:null,labelLookup:!0,experiments:[],shownTabs:[],askEnabled:!1,coach:`mina`,about:{military:!1,ironLow:!1},goal:null};export{e as t};

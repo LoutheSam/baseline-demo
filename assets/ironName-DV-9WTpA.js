@@ -1,0 +1,1 @@
+var e=/^(?!.*(?:\b(?:no|without) iron\b|\biron[- ]?free\b)).*(?:\biron\b|ferrous|ferric|feosol|\bslow fe\b|floradix|proferrin)/i;export{e as t};
